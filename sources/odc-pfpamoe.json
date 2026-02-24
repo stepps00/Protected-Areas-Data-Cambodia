@@ -1,0 +1,19 @@
+{
+    "source_name":"Open Data Cambodia",
+    "source_dataset":"Marine fisheries management area",
+    "source_name_value":"odc-marine",
+    "license_type":"CC-BY 4.0",
+    "license_text":"License: CC-BY-4.0 - You are free to: Share — copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt — remix, transform, and build upon the material for any purpose, even commercially. The licensor cannot revoke these freedoms as long as you follow the license terms. Under the following terms: Attribution — You must give appropriate credit , provide a link to the license, and indicate if changes were made . You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.",
+    "countries":"Cambodia",
+    "url_license":"https://data.opendevelopmentcambodia.net/dataset/protected-areas-and-forests-2013",
+    "url_license_archived":"https://web.archive.org/web/20250217045123/https://data.opendevelopmentcambodia.net/dataset/protected-areas-and-forests-2013",
+    "url_home":"https://opendevelopmentcambodia.net/",
+    "url_home_archived":"https://web.archive.org/web/20250729205901/https://opendevelopmentcambodia.net/",
+    "url_download_page":"https://data.opendevelopmentcambodia.net/dataset/protected-areas-and-forests-2013",
+    "url_download_page_archived":"https://web.archive.org/web/20250217045123/https://data.opendevelopmentcambodia.net/dataset/protected-areas-and-forests-2013",
+    "url_download":"https://data.opendevelopmentcambodia.net/dataset/273273ea-7f08-4a9e-b540-d2f3357e7e69/resource/95f2459f-67c5-44b9-aabb-ea6ac0d6d809/download/protected-areas-with-protected-forest.zip",
+    "url_download_archived":"https://web.archive.org/web/20250818201115/https://data.opendevelopmentcambodia.net/dataset/273273ea-7f08-4a9e-b540-d2f3357e7e69/resource/95f2459f-67c5-44b9-aabb-ea6ac0d6d809/download/protected-areas-with-protected-forest.zip",
+    "date_accessed":"2025-08-18",
+    "note":"The PAMoE.shp and PF.shp files were used to develop features.",
+    "description":"Protected areas and forests of Cambodia."
+}

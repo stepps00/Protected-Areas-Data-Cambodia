@@ -1,0 +1,19 @@
+{
+    "source_name":"Open Data Cambodia",
+    "source_dataset":"Marine fisheries management area",
+    "source_name_value":"odc-marine",
+    "license_type":"CC-BY 4.0",
+    "license_text":"License: CC-BY-4.0 - You are free to: Share — copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt — remix, transform, and build upon the material for any purpose, even commercially. The licensor cannot revoke these freedoms as long as you follow the license terms. Under the following terms: Attribution — You must give appropriate credit , provide a link to the license, and indicate if changes were made . You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.",
+    "countries":"Cambodia",
+    "url_license":"https://data.opendevelopmentcambodia.net/dataset/marine-fisheries-management-area",
+    "url_license_archived":"https://web.archive.org/web/20250315135431/https://data.opendevelopmentcambodia.net/dataset/marine-fisheries-management-area",
+    "url_home":"https://opendevelopmentcambodia.net/",
+    "url_home_archived":"https://web.archive.org/web/20250729205901/https://opendevelopmentcambodia.net/",
+    "url_download_page":"https://data.opendevelopmentcambodia.net/dataset/marine-fisheries-management-area",
+    "url_download_page_archived":"https://web.archive.org/web/20250315135431/https://data.opendevelopmentcambodia.net/dataset/marine-fisheries-management-area",
+    "url_download":"https://data.opendevelopmentcambodia.net/geoserver/ODCambodia/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ODCambodia%3Amarine-fisheries-management-area&outputFormat=geopackage",
+    "url_download_archived":"https://web.archive.org/web/20250818200940/https://data.opendevelopmentcambodia.net/geoserver/ODCambodia/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ODCambodia%3Amarine-fisheries-management-area&outputFormat=geopackage",
+    "date_accessed":"2025-08-18",
+    "note":"Source features were dissolved on the Zone attribute to create geometries and attributes.",
+    "description":"Protected marine and fisheries of Cambodia."
+}
