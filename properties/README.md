@@ -1,4 +1,4 @@
-# Protected-Areas-Data-Afghanistan Properties
+# Protected-Areas-Data-Cambodia Properties
 
 - `id`: A unique feature identifier. Integer value.
 	- _Example: 24_
